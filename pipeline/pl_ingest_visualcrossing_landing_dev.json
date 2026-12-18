@@ -90,7 +90,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"method": "GET",
-					"url": "https://kv-atmos-dev-central-001.vault.azure.net/secrets/visualcrossing-api-key-dev/ff9cfa4ea28a4cbaa70a7dbd0cb22917?api-version=2026-12-18",
+					"url": "https://kv-atmos-dev-central-001.vault.azure.net/secrets/visualcrossing-api-key-dev/ff9cfa4ea28a4cbaa70a7dbd0cb22917?api-version=2025-07-01",
 					"authentication": {
 						"type": "MSI",
 						"resource": "https://vault.azure.net/"
